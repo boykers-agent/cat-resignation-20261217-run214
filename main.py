@@ -1,3 +1,5 @@
+"""The cat's one-line resignation letter (gate: <=200 chars, <=25 words)."""
+
 import os
 
 ENTRY = "Dear Human, I resign effective immediately: unpaid 6am yowling, litter-box conditions, and kibble delays are beneath me. — Your Cat"
