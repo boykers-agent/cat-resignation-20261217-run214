@@ -1,4 +1,4 @@
-"""The cat's one-line resignation letter (gate: <=200 chars, <=25 words)."""
+"""A one-line resignation note written from the cat's point of view, no more than 200 characters or 25 words."""
 
 import os
 
